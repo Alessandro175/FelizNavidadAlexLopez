@@ -1,0 +1,24 @@
+{
+  "destinatario": "Alex López Lucana",
+  "ocasion": "Navidad 2026",
+  "parrafos": [
+    "Padrino Alex, no quería dejar pasar la Navidad sin decirle cuánto le agradezco.",
+    "Durante muchos años usted me ha sorprendido con regalos muy bonitos. Yo sé que ha puesto cariño en cada uno y quiero que sepa que nunca los he dado por sentado. Me han hecho muy feliz y los recuerdo con muchísimo agradecimiento.",
+    "Por eso esta vez quise ser yo quien tuviera un detalle con usted. Preparé esta página, escogí nuestras fotos y pensé en cada parte. No se trata de cuánto cuesta, sino de que quería darle algo hecho por mí y dedicado especialmente a usted.",
+    "Me siento muy agradecido de tenerlo como padrino. Ojalá al ver esta sorpresa sepa lo importante que es para mí y cuánto valoro todo lo que ha hecho.",
+    "Le deseo una Navidad llena de alegría, salud y buenos momentos con toda la familia. Espero que el próximo año venga con muchas cosas buenas para usted.",
+    "Gracias por tantos años de cariño, padrino. Lo quiero mucho y siempre voy a recordar todo lo que ha hecho por mí."
+  ],
+  "firma": "Alessandro",
+  "mensaje_final": "Este regalo es mi manera de decirle gracias. Lo preparé con mucho cariño. Feliz Navidad, padrino.",
+  "album": {
+    "titulo": "Algunos recuerdos que quise reunir",
+    "imagenes": [
+      "assets/images/recuerdo-01.jpg",
+      "assets/images/recuerdo-02.jpg",
+      "assets/images/recuerdo-03.jpg",
+      "assets/images/recuerdo-04.jpg",
+      "assets/images/recuerdo-05.jpg"
+    ]
+  }
+}

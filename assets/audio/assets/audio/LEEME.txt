@@ -1,0 +1,1 @@
+Para activar el reproductor, coloca aquí tu archivo de audio y nómbralo navidad.mp3. El proyecto ya está configurado para reproducir assets/audio/navidad.mp3 al pulsar el botón MÚSICA. El MP3 que compartiste no se incluye dentro del ZIP.

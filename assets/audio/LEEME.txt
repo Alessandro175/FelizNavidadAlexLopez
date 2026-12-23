@@ -1,0 +1,2 @@
+La canción navidad.mp3 ya está incluida. Se inicia automáticamente al pulsar «Descubrir mi regalo».
+Los navegadores bloquean el audio con sonido antes de cualquier interacción; por eso el primer clic inicia la música sin un botón manual.

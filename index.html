@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071711">
+  <title>Para mi padrino Alex | Navidad 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="scene-glow glow-one"></div>
+  <div class="scene-glow glow-two"></div>
+  <div id="snow" aria-hidden="true"></div>
+  <div id="sparkles" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" id="brandHome"><span>✦</span> NAVIDAD 2026</a>
+      <div class="topbar-right">
+        <span class="topbar-caption">UNA NAVIDAD ESPECIAL</span>
+        <div class="topbar-actions">
+          <span class="step-indicator" id="stepIndicator">01 / 05</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Cada pantalla ocupa exactamente el área visible. JS muestra solo una. -->
+      <section class="screen active hero-screen" id="screen-home" aria-labelledby="homeTitle">
+        <div class="hero-layout">
+          <div class="hero-copy reveal">
+            <p class="eyebrow"><span class="eyebrow-line"></span> UNA NAVIDAD PARA RECORDAR</p>
+            <p class="pretitle">Este año quise hacer algo distinto para</p>
+            <h1 id="homeTitle">Padrino<br><em>Alex.</em></h1>
+            <p class="recipient">Alex López Lucana</p>
+            <div class="gold-divider"></div>
+            <p class="hero-message">Padrino, esta Navidad quería darle algo diferente.<br><strong>Algo que preparé pensando en usted.</strong></p>
+            <button class="main-button" id="beginButton" type="button">DESCUBRIR MI REGALO <span>↗</span></button>
+            <p class="hero-footnote">DE ALESSANDRO PARA SU PADRINO · NAVIDAD 2026</p>
+          </div>
+          <div class="hero-emblem reveal" aria-label="Emblema navideño decorativo">
+            <div class="emblem-orbit orbit-one"></div>
+            <div class="emblem-orbit orbit-two"></div>
+            <div class="emblem-center"><span>✦</span><strong>A</strong><small>CON CARIÑO</small></div>
+            <span class="emblem-spark spark-one">✧</span><span class="emblem-spark spark-two">✦</span>
+            <p class="emblem-caption">UN DETALLE HECHO<br><em>ESPECIALMENTE PARA USTED</em></p>
+          </div>
+        </div>
+        <div class="hero-bottom-note"><span>DESLIZA CON EL CORAZÓN</span><i></i><span>01 — 06</span></div>
+        <div class="bottom-ornament">CON GRATITUD Y MUCHO CARIÑO <span>♥</span></div>
+      </section>
+
+      <section class="screen story-screen" id="screen-story" aria-labelledby="storyTitle">
+        <div class="screen-content reveal">
+          <p class="chapter-label">01 <span>—</span> UNAS PALABRAS</p>
+          <div class="mini-star">✧</div>
+          <p class="eyebrow">LO QUE QUIERO DECIRLE</p>
+          <h2 id="storyTitle">Padrino, hay cosas<br><em>que siempre recuerdo.</em></h2>
+          <div class="gold-divider"></div>
+          <p class="screen-text">Cada Navidad me acuerdo de usted y de todos los detalles que ha tenido conmigo. Quería aprovechar esta fecha para darle las gracias de una manera diferente.</p>
+          <p class="screen-text">Me ha hecho regalos muy bonitos durante muchos años, y de verdad los recuerdo con mucho cariño. Esta vez quería que usted también recibiera una sorpresa hecha por mí.</p>
+          <div class="story-highlight story-quote">
+            <span class="quote-mark">“</span>
+            <div><span>SE LO QUERÍA DECIR</span><strong>Me acuerdo de cada detalle, padrino. Gracias por tanto.</strong></div>
+            <span class="quote-spark">✦</span>
+          </div>
+          <button class="main-button" id="storyNextButton" type="button">QUIERO MOSTRARLE ALGO MÁS <span>→</span></button>
+        </div>
+        <div class="side-decoration" aria-hidden="true">❧</div>
+      </section>
+
+      <section class="screen gift-screen" id="screen-gift" aria-labelledby="giftTitle">
+        <div class="screen-content reveal">
+          <p class="chapter-label">02 <span>—</span> UNA SORPRESA</p>
+          <p class="eyebrow">ESTA SORPRESA ES PARA USTED</p>
+          <h2 id="giftTitle">Un detalle<br><em>hecho por mí.</em></h2>
+          <p class="screen-text gift-intro">No es un regalo de tienda. Lo preparé yo, con tiempo y mucho cariño. Espero que le guste. ¡Ábralo!</p>
+
+          <button class="gift-button" id="openGiftButton" type="button" aria-label="Abrir el regalo">
+            <span class="gift-aura"></span>
+            <span class="christmas-tree-scene" aria-hidden="true">
+              <span class="tree-star">✦</span>
+              <span class="tree-topper-glow"></span>
+              <span class="tree-layer layer-1"></span>
+              <span class="tree-layer layer-2"></span>
+              <span class="tree-layer layer-3"></span>
+              <span class="tree-layer layer-4"></span>
+              <span class="tree-layer layer-5"></span>
+              <span class="tree-trunk"></span>
+              <span class="tree-garland garland-1"></span>
+              <span class="tree-garland garland-2"></span>
+              <span class="tree-garland garland-3"></span>
+              <span class="tree-bauble bauble-1"></span>
+              <span class="tree-bauble bauble-2"></span>
+              <span class="tree-bauble bauble-3"></span>
+              <span class="tree-bauble bauble-4"></span>
+              <span class="tree-bauble bauble-5"></span>
+              <span class="tree-bauble bauble-6"></span>
+              <span class="tree-bauble bauble-7"></span>
+              <span class="tree-bauble bauble-8"></span>
+              <span class="tree-lights"></span>
+              <span class="tree-present present-1"><i></i></span>
+              <span class="tree-present present-2"><i></i></span>
+              <span class="tree-present present-3"><i></i></span>
+              <span class="tree-snow-base"></span>
+            </span>
+            <span class="gift-instruction" id="giftInstruction">ABRIR MI REGALO</span>
+          </button>
+          <p class="gift-subline">No hay un precio para este detalle; lo importante es que lo hice pensando en usted.</p>
+          <div class="gift-promise"><span>✦</span> DE MÍ, PARA USTED <span>✦</span></div>
+        </div>
+      </section>
+
+
+      <section class="screen memories-screen" id="screen-memories" aria-labelledby="memoriesTitle">
+        <div class="memories-content">
+          <p class="chapter-label">03 <span>—</span> RECUERDOS ESPECIALES</p>
+          <p class="eyebrow">REUNÍ ESTAS FOTOS CON CARIÑO</p>
+          <h2 id="memoriesTitle">Unos recuerdos<br><em>que quería compartir.</em></h2>
+          <p class="memories-intro">Elegí estas fotos porque quería compartirlas con usted. Cada una tiene algo especial y me alegra poder reunirlas en este pequeño regalo.</p>
+          <div class="gallery-meta"><span>FOTOS QUE QUISE COMPARTIR</span><span id="galleryCount">01 — 05</span></div>
+          <div class="photo-gallery">
+            <button class="photo-card photo-main" type="button" data-photo="assets/images/recuerdo-01.jpg" aria-label="Ver fotografía 1">
+              <img src="assets/images/recuerdo-01.jpg" alt="Recuerdo familiar al aire libre">
+              <span>Un recuerdo que guardo</span>
+            </button>
+            <button class="photo-card" type="button" data-photo="assets/images/recuerdo-02.jpg" aria-label="Ver fotografía 2">
+              <img src="assets/images/recuerdo-02.jpg" alt="Padrino Alex en una actividad deportiva">
+              <span>Un momento suyo</span>
+            </button>
+            <button class="photo-card" type="button" data-photo="assets/images/recuerdo-03.jpg" aria-label="Ver fotografía 3">
+              <img src="assets/images/recuerdo-03.jpg" alt="Padrino Alex en una reunión">
+              <span>Otro recuerdo bonito</span>
+            </button>
+            <button class="photo-card" type="button" data-photo="assets/images/recuerdo-04.jpg" aria-label="Ver fotografía 4">
+              <img src="assets/images/recuerdo-04.jpg" alt="Padrino Alex en una ceremonia de reconocimiento">
+              <span>Un logro que admiro</span>
+            </button>
+            <button class="photo-card" type="button" data-photo="assets/images/recuerdo-05.jpg" aria-label="Ver fotografía 5">
+              <img src="assets/images/recuerdo-05.jpg" alt="Padrino Alex con su mascota">
+              <span>También estos momentos</span>
+            </button>
+          </div>
+          <p class="gallery-hint">PULSE UNA FOTO PARA VERLA EN GRANDE · USE ← Y → PARA CAMBIAR</p>
+          <button class="main-button" id="memoriesNextButton" type="button">SEGUIR A MI CARTA <span>→</span></button>
+        </div>
+      </section>
+<div class="lightbox hidden" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Fotografía ampliada">
+        <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Cerrar fotografía">×</button>
+        <button class="lightbox-arrow prev" id="lightboxPrev" type="button" aria-label="Fotografía anterior">‹</button>
+        <img id="lightboxImage" src="" alt="Fotografía ampliada">
+        <div class="lightbox-caption"><span id="lightboxCaption">RECUERDO</span><span id="lightboxCounter">01 / 05</span></div>
+        <button class="lightbox-arrow next" id="lightboxNext" type="button" aria-label="Fotografía siguiente">›</button>
+      </div>
+
+      <section class="screen letter-screen" id="screen-letter" aria-labelledby="letterTitle">
+        <div class="letter-stage reveal">
+          <p class="chapter-label">04 <span>—</span> CON TODO MI CARIÑO</p>
+          <article class="letter-card">
+            <div class="wax-seal">A</div>
+            <p class="letter-kicker">UNA CARTA PARA USTED</p>
+            <h2 id="letterTitle">Padrino Alex,</h2>
+            <div class="letter-divider"></div>
+            <div id="letterContent" class="letter-content">
+              <p>Padrino Alex, no quería dejar pasar la Navidad sin decirle cuánto le agradezco.</p>
+              <p>Durante muchos años usted me ha sorprendido con regalos muy bonitos. Yo sé que ha puesto cariño en cada uno y quiero que sepa que nunca los he dado por sentado. Me han hecho muy feliz y los recuerdo con muchísimo agradecimiento.</p>
+              <p>Por eso esta vez quise ser yo quien tuviera un detalle con usted. Preparé esta página, escogí nuestras fotos y pensé en cada parte. No se trata de cuánto cuesta, sino de que quería darle algo hecho por mí y dedicado especialmente a usted.</p>
+              <p>Me siento muy agradecido de tenerlo como padrino. Ojalá al ver esta sorpresa sepa lo importante que es para mí y cuánto valoro todo lo que ha hecho.</p>
+              <p>Le deseo una Navidad llena de alegría, salud y buenos momentos con toda la familia. Espero que el próximo año venga con muchas cosas buenas para usted.</p>
+              <p class="thank-you">Gracias por tantos años de cariño, padrino. Lo quiero mucho y siempre voy a recordar todo lo que ha hecho por mí.</p>
+            </div>
+            <div class="letter-signature">Con mucho cariño,<br><strong>Alessandro</strong> <span>♥</span></div>
+            <div class="letter-date">NAVIDAD · 2026</div>
+          </article>
+          
+          <div class="letter-actions"><p class="letter-end-note">Con cariño, para usted. Feliz Navidad. ♥</p></div>
+        </div>
+      </section>
+    </main>
+
+    <nav class="progress-nav" aria-label="Progreso de la sorpresa">
+      <button class="progress-dot current" data-screen="0" aria-label="Pantalla de inicio"></button>
+      <button class="progress-dot" data-screen="1" aria-label="Agradecimiento"></button>
+      <button class="progress-dot" data-screen="2" aria-label="Regalo"></button>
+      <button class="progress-dot" data-screen="3" aria-label="Recuerdos"></button>
+      <button class="progress-dot" data-screen="4" aria-label="Carta"></button>
+      </nav>
+  </div>
+
+  <audio id="christmasAudio" src="assets/audio/navidad.mp3" preload="auto" loop></audio>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
